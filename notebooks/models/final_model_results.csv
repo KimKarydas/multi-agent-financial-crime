@@ -1,0 +1,2 @@
+Configuration,Threshold,Actual Laundering Rate (%),Predicted Laundering Rate (%),Actual Laundering Transactions,Flagged Transactions,Correctly Detected,False Positives,Missed Laundering,Precision,Recall,F1 Score,ROC-AUC,PR-AUC
+Regularised,0.617743380870431,0.20492233692855416,7.198405780358962,1561,54834,1405,53429,156,0.02562278878068352,0.9000640614990391,0.049827112332653606,0.9504905216801565,0.1363755232260194
